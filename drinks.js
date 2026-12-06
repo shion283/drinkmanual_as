@@ -73,7 +73,7 @@ const drinks = [
     category:"リキュール",
     taste:"甘く、まろやか",
     aroma:"ココナッツ",
-    alcohol:"21%（一般的なマリブ）",
+    alcohol:"17%",
     feature:"ラムをベースにしたココナッツ風味のリキュール。",
     cocktails:"マリブコーク、マリブオレンジ",
     guide:"ココナッツの甘い香りがする南国風のお酒"
@@ -84,7 +84,7 @@ const drinks = [
     category:"リキュール",
     taste:"濃厚な甘味とほのかな苦味",
     aroma:"杏仁豆腐、アーモンドに似た香り",
-    alcohol:"20〜30%程度",
+    alcohol:"24%",
     feature:"杏仁やアーモンドに似た香りを持つリキュール。",
     cocktails:"アマレットジンジャー、アマレットミルク",
     guide:"杏仁豆腐のような甘い香りが特徴のお酒"
