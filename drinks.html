@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ドリンク解説</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>ドリンクマニュアル</h1>
+
+<label for="pageSelect">ページ選択</label>
+
+<select id="pageSelect" onchange="location.href=this.value">
+    <option value="index.html">カクテル検索</option>
+    <option value="drinks.html" selected>ドリンク解説</option>
+</select>
+
+<hr>
+
+<h2>ドリンク解説</h2>
+
+<label for="categoryFilter">種類</label>
+
+<select id="categoryFilter">
+
+    <option value="">すべて</option>
+    <option value="スピリッツ">スピリッツ</option>
+    <option value="ウィスキー">ウィスキー</option>
+    <option value="リキュール">リキュール</option>
+    <option value="焼酎">焼酎</option>
+    <option value="ビール">ビール</option>
+    <option value="ワイン">ワイン</option>
+    <option value="日本酒">日本酒</option>
+    <option value="ノンアルコール">ノンアルコール</option>
+    <option value="シロップ">シロップ</option>
+
+</select>
+
+<label for="drinkSearch">ドリンク名・特徴検索</label>
+
+<input id="drinkSearch" placeholder="例：カシス、甘い、桃">
+
+<p id="resultCount"></p>
+
+<div id="descriptionList"></div>
+
+<script src="drinks.js"></script>
+
+</body>
+</html>
