@@ -1,24 +1,93 @@
-body{
 
-font-family:sans-serif;
-background:#f4f4f4;
-padding:20px;
-
+* {
+    box-sizing: border-box;
 }
 
-select,input{
-
-width:100%;
-padding:10px;
-margin-bottom:10px;
-
+body {
+    font-family: sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 0;
+    color: #222;
 }
 
-.card{
+h1 {
+    font-size: 26px;
+}
 
-background:white;
-padding:15px;
-margin-bottom:10px;
-border-radius:8px;
+h2 {
+    font-size: 22px;
+}
 
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#pageSelect {
+    font-weight: bold;
+    border: 2px solid #555;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 15px 0;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.description-card {
+    border-left: 4px solid #555;
+}
+
+.description-card h3 {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.description-card p {
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.category-tag {
+    display: inline-block;
+    background: #e8e8e8;
+    color: #444;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.customer-guide {
+    background: #f0f4f8;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+
+.customer-guide p {
+    margin-bottom: 0;
+}
+
+#resultCount {
+    font-size: 14px;
+    color: #666;
 }
